@@ -10,3 +10,5 @@
 - Modularity: Driver code remains independent of application logic.
 - Flexibility: Different functions can be registered for the same event.
 - Event-driven programming: Actions can be executed when an event occurs.
+
+## 3. How to call a register in C ?
