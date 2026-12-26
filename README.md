@@ -12,3 +12,5 @@
 - Event-driven programming: Actions can be executed when an event occurs.
 
 ## 3. How to call a register in C ?
+
+## 4. To set and clear a particular bit in a variable using pass by reference. Use structure to value and bit position will be the member of an structure.
